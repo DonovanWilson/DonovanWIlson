@@ -1,4 +1,4 @@
-## Hey, I'm Donovan 👋
+## Hey, I'm Donovan
 
 I'm a full-stack developer in **Phnom Penh, Cambodia**. I build clean, fast websites and web apps that are easy to use, for real businesses with real customers.
 
