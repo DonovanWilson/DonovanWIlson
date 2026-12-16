@@ -10,7 +10,7 @@ I run **[Webly](https://weblykh.com)**, a small studio that helps local SMEs get
 - **Working with:** HTML · CSS · JavaScript · Next.js · TypeScript · Tailwind
 - **Leveling up in:** React and back-end architecture
 
-📫 Want to work together? Visit **[my portfolio](https://donovanwilson-portfolio.vercel.app/)** or **[Webly](https://weblykh.com)**.
+Want to work together? Visit **[my portfolio](https://donovanwilson-portfolio.vercel.app/)** or **[Webly](https://weblykh.com)**.
 
 
 
